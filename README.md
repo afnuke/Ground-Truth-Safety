@@ -1,5 +1,9 @@
 # Ground Truth — Safety
 
+<iframe width="315" height="560" src="https://www.youtube.com/embed/VPn3ZdlfSsE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+Watch on YouTube: https://youtube.com/shorts/VPn3ZdlfSsE
+
 **COMING SOON** — a new project in the **Ground Truth** series by Bryan Lee (AFnuke) / AI collaboration.
 
 **What it is:** the harm records — what happened to workers and to the land, from the government's own public files, translated into numbers a normal person can hold.
